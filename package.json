@@ -1,0 +1,15 @@
+{
+  "name": "pi-status-widget",
+  "version": "1.0.0",
+  "description": "pi 中文状态栏：在输入框上方显示日期、时间、天气、API 余额",
+  "license": "MIT",
+  "keywords": ["pi-package", "status", "widget", "weather", "balance", "chinese"],
+  "type": "module",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "pi": {
+    "extensions": ["./src/index.ts"]
+  }
+}
